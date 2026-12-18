@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+mysql-init.txt
+
+# Temporary testing files
+test.py
+test_connection.py
+check_libraries.py
+
+# VS Code settings
+.vscode/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
